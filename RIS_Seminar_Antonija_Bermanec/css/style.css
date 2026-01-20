@@ -1,0 +1,418 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+
+    background-color: whitesmoke;
+    color: black;
+    margin: 0;
+    padding: 0;
+    font-family: "outfit", sans-serif;
+}
+
+
+
+.outfit-title {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+
+
+
+
+.nav-bar {
+    position: sticky;
+    top: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+img {
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Flexbox */
+.flex-container {
+    display: flex;
+    gap: 20px;
+}
+
+.flex-wrap {
+    flex-wrap: wrap;
+}
+
+.justify-between {
+    justify-content: space-between;
+}
+
+.align-center {
+    align-items: center;
+}
+
+.justify-center {
+    justify-content: center;
+}
+
+.justify-around {
+    justify-content: space-around;
+}
+
+.flex-column {
+    flex-direction: column;
+}
+
+.flex-row {
+    flex-direction: row;
+}
+
+/* Header */
+
+
+.main-nav {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: none;
+}
+
+.mobile-nav {
+    font-size: 24px;
+    cursor: pointer;
+    display: block;
+}
+
+/* Headline */
+.headline {
+    height: calc(100vh - 100px);
+    background: url(../img/banner.jpg) no-repeat center/cover;
+    background-position-x: 70%;
+    padding: 0 10px;
+}
+
+.headline h1 {
+    color: whitesmoke;
+    padding: 20px;
+    font-size: 48px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Content */
+.content {
+    /* padding: 20px; */
+}
+
+.content h2 {
+    margin-bottom: 40px;
+    font-size: 36px;
+    text-align: center;
+}
+
+.content article {
+    padding: 5px;
+    background-color: whitesmoke;
+    color: black;
+    margin-bottom: 10px;
+    border-radius: 12px;
+}
+
+.content article img {
+    border-radius: 8px;
+
+}
+
+.content article h3 {
+    text-align: center;
+}
+
+.content article p {
+    margin: 10px;
+    text-align: justify;
+
+}
+
+.content article.product {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+
+.content article.product .image {
+    flex: 0 0 300px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.content article.product .text {
+    flex: 1;
+    max-width: 420px;
+}
+
+.content article.product h3 {
+    text-align: left;
+    margin: 0 0 10px 0;
+}
+
+.content article.product p {
+    margin: 0;
+    text-align: left;
+    max-width: none;
+    line-height: 1.6;
+}
+
+.content .container {
+    justify-content: flex-start;
+    padding-left: 80px;
+}
+
+.contact-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    border: 2px solid #2e240c;
+    color: #2e240c;
+    text-decoration: none;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+.contact-btn:hover {
+    background-color: #2e240c;
+    color: white;
+}
+
+
+/* FOOTER */
+footer {
+    text-align: center;
+}
+
+.footer-nav {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-nav a {
+    color: black;
+    text-decoration: none;
+}
+
+.footer-nav a:hover {
+    color: rgb(46, 36, 12);
+}
+
+/* TABLET */
+@media screen and (min-width: 768px) {
+    .content article {
+        width: calc(50% - 20px);
+    }
+}
+
+/* DESKTOP */
+@media screen and (min-width: 1199px) {
+    .flex-row-desktop {
+        flex-direction: row;
+    }
+
+    .content article {
+        width: calc(33% - 20px)
+    }
+
+    footer div:first-child {
+        text-align: left;
+    }
+
+    .footer-nav {
+        text-align: right;
+    }
+
+    .mobile-nav {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+    }
+
+    .main-nav li {
+        margin: 0 10px;
+    }
+
+    .main-nav a {
+        text-decoration: none;
+        color: black;
+        font-weight: bold;
+        font-size: 18px;
+    }
+
+    .main-nav a::after {
+        content: '';
+        display: block;
+        width: 0;
+        height: 2px;
+        background: rgb(46, 36, 12);
+        transition: width .3s;
+    }
+
+    .main-nav a:hover::after {
+        width: 100%;
+    }
+
+    .main-nav a:hover {
+        color: rgb(46, 36, 12);
+    }
+}
+
+/*MOBILE*/
+@media screen and (max-width: 768px) {
+    .content article.product {
+        gap: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .content article.product img {
+        width: 100%;
+    }
+
+    .content article.product .text {
+        max-width: 100%;
+    }
+
+    .main-nav {
+        display: none;
+        flex-direction: column;
+        gap: 12px;
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        position: absolute;
+        right: 20px;
+        top: 70px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+
+    }
+
+    .main-nav.open {
+        display: flex;
+    }
+
+    .main-nav a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .main-nav a::after {
+        content: '';
+        display: block;
+        width: 0;
+        height: 2px;
+        background: rgb(46, 36, 12);
+        transition: width 0.3s;
+    }
+
+    .main-nav a:hover::after {
+        width: 100%;
+    }
+
+    nav {
+        position: relative;
+    }
+}
+
+
+
+/*explore button*/
+html {
+    scroll-behavior: smooth;
+}
+
+.explore-btn {
+    background: rgba(0, 0, 0, 0.45);
+    border: 2px solid white;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 999px;
+    text-decoration: none;
+}
+
+
+.explore-btn:hover {
+    background-color: white;
+    color: black;
+}
+
+.headline {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+/*Contact form*/
+.contact-section {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.contact-intro {
+    margin-bottom: 40px;
+    color: #555;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 14px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: "Outfit", sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #2e240c;
+}
+
+.contact-form button {
+    align-self: flex-start;
+    padding: 12px 30px;
+    border: 2px solid #2e240c;
+    background: none;
+    color: #2e240c;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #2e240c;
+    color: white;
+}
